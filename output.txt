@@ -1,8 +1,9 @@
-1
-abc
-2
-b
-[1, 2, 3]
-defaultdict(<class 'int'>, {'a': 1, 1: 'abc', 2: 2, 'ab': 'b', '123': [1, 2, 3]})
-defaultdict(<class 'list'>, {'raj': [1, 2, 3]})
-defaultdict(<class 'list'>, {'raj': [1, 2, 3, 4]})
+OrderedDict({1: 'raj', 3: 'striver', 2: 'tuf', 7: 'msd'})
+key 10 is not in dict
+OrderedDict({1: 'raj', 3: 'striver', 2: 'tuf', 7: 'msd', 10: 'messi'})
+OrderedDict({3: 'striver', 2: 'tuf', 7: 'msd', 10: 'messi', 1: 'raj'})
+OrderedDict({10: 'messi', 3: 'striver', 2: 'tuf', 7: 'msd', 1: 'raj'})
+OrderedDict({3: 'striver', 2: 'tuf', 7: 'msd', 1: 'raj', 10: 'messi'})
+(10, 'messi')
+OrderedDict({3: 'striver', 2: 'tuf', 7: 'msd', 1: 'raj'})
+OrderedDict({3: 'striver', 2: 'tuf', 1: 'raj'})
